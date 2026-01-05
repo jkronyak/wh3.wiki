@@ -12,6 +12,7 @@
         * lord/hero recruit rank increase
         * unit recruit rank increase
         * recruitment capacity increase
+        * recruitment cost reduction
         * research rate increase
         * faction/race-specific buffs
     * Metrics:
