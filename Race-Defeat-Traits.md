@@ -6,4 +6,8 @@
 * Bonuses should either/or:
     * Make your army/lord good at something that the defeated race is good at (ex. AP damage after fighting dark elves)
     * Make your army/lord good at fighting that race (ex. AP damage after fighting dwarfs)
-* Need to do more research and planning on this
+* Bonuses should do some or all of:
+    * Provide a thematic bonus *from* that race
+    * Provide a thematic bonus *against* that race
+    * Army bonus
+    * Lord bonus
