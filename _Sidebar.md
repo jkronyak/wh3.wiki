@@ -1,5 +1,5 @@
 
-- [[Home]]
+# [[Home]]
 
 ## Planning
-[[Difficulty Mod]]
+### ## [[Difficulty Mod]]
