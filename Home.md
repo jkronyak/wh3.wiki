@@ -1,0 +1,1 @@
+This repository will host the mods I have created for Total War: Warhammer 3, as well as additional research and planning.
