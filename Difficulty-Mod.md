@@ -13,6 +13,7 @@ Potential Bonuses:
 [Scaling AI Difficulty](https://steamcommunity.com/sharedfiles/filedetails/?id=2969720766&searchtext=Difficulty) by Cerb
 
 ### Feature Ideas
+* Should we remove/nerf the existing bonuses, from handicaps and potential?
 * Grant bonuses to the AI based on player progression
     * Bonuses:
         * upkeep reduction
