@@ -18,7 +18,11 @@ Potential:
 [Scaling AI Difficulty](https://steamcommunity.com/sharedfiles/filedetails/?id=2969720766&searchtext=Difficulty) by Cerb
 
 ### Feature Ideas
-* Should we remove/nerf the existing bonuses, from handicaps and potential?
+* Should this mod remove or adjust the existing AI bonuses granted by difficulty and faction potential?
+    * Would allow for this mod to completely manage the difficulty, and base it on player strength and/or turn count.
+    * Customization would allow the user to define minimum bonuses granted to the AI, if the removal of the vanilla bonuses makes the game too easy.
+    * The removal of vanilla AI bonuses could be relegated as an optional submod. 
+
 * Grant bonuses to the AI based on player progression
     * Bonuses:
         * upkeep reduction
