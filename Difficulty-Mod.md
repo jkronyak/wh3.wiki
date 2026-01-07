@@ -8,11 +8,8 @@ Potential:
 * Raises minimum potential from **-175 to -100**
 * Reduces AR potential multiplier in the shroud from **2.5 to 1**
 Potential Bonuses:
-* Building Cost Reduction: 
-    * (-999 to -76): 0 to 0 (no change)
-    * (-75 to -1): 0 to 0 (no change)
-    * (-0 to 400): [10%, 80%] to [30%, 70%] (min +20, max -10)
-    * (401 to 999): [80%, 80%] to [70%, 70%] (min -10, max -10)
+
+
 [Scaling AI Difficulty](https://steamcommunity.com/sharedfiles/filedetails/?id=2969720766&searchtext=Difficulty) by Cerb
 
 ### Feature Ideas
@@ -39,3 +36,7 @@ Potential Bonuses:
     * min turn before each buff is applied
     * increase/decrease effect strength
 * Bonuses granted to the AI based on turn count (maybe)
+
+Alternative:
+* Calculate player strength as above, but grant additional faction potential.
+* Or do the same based on turn count
