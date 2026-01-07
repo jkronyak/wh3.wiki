@@ -1,5 +1,11 @@
 Faction potential (FP) is a numeric value assigned to each faction at the start of the campaign that grants bonuses based on the value. 
 
+Functions related to faction potential:
+* `cm:faction_set_total_potential_override_value(faction, true, override_amount)`
+* `cm:faction_set_potential_modifier(faction, increase_amount)`
+* `cm:faction_get_total_potential_override_value(faction_name)`
+
+
 # Potential Basics
 Each faction has four FP-related values associated with it which are predetermined, defined in db/faction_potential_categories_tables. 
 * Base Value: 
