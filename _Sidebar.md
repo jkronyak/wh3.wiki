@@ -3,7 +3,7 @@
 
 ***
 ### Planning
-#### [[Difficulty Mod - Concept A]]
+#### [[Difficulty Mod ‐ Concept A]]
 #### [[Race Defeat Traits]]
 
 ***
