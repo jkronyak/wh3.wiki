@@ -3,5 +3,9 @@
 
 ***
 ### Planning
-#### [[Difficulty Mod]]
+#### [[Difficulty Mod - Concept A]]
 #### [[Race Defeat Traits]]
+
+***
+### Research
+#### [[Faction Potential]]
