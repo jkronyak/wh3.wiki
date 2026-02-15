@@ -9,8 +9,7 @@ Caste, Category, Class:
 War Wagon: chariot, war machine, chariot
 
 
-
-Unit Sets:
+Noted Unit Sets:
 all_land_units
 all_land_artillery
 
@@ -41,6 +40,44 @@ missile_units (caste: missile_cavalry, missile_infantry, warmachine, and individ
 wh3_dlc27_monsters_lords_heroes (caste: lord, hero, monster, monstrous_cavalry, monstrous_infantry)
 
 
+all_units, all_land_units, all_units_excluding_artillery, dlc14_all_units_excluding_characters
+
+
 Quick Notes:
 Don't need unit_set_special_ability_phase_junctions_tables (probably)
 Can share 1 phase per number
+
+Dreadquake Mortar:
+* Caste:       warhmachine
+* Category:    war_machine
+* Class:       chariot
+
+Little Grom:
+* Caste:       chariot
+* Category:    war_machine
+* Class:       chariot
+
+Medusa:
+* Caste:       monster
+* Category:    inf_melee
+* Class:       inf_mel
+
+
+
+
+## Included Unit Sets
+1. All Units - all_units OR all_land_units
+2. Characters - characters
+3. Missile Infantry - infantry_units_missile
+4. Artillery - artillery_units OR all_land_artillery
+5. War Machines - war_machines
+6. Cavalry - cavalry_units
+7. Chariots - 
+
+
+1. Global
+2. Characters
+3. Infantry
+4. Artillery/War Machines
+5. Cavalry and Chariots
+6. Monsters
