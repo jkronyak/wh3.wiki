@@ -75,9 +75,10 @@ Medusa:
 7. Chariots - 
 
 
-1. Global
-2. Characters
-3. Infantry
-4. Artillery/War Machines
+
+1. Global - all_units - (class: ALL)
+2. Characters - characters - (caste: lord, hero)
+3. Infantry - infantry_units - (caste: melee_infantry, missile_infantry, monstrous_infantry)
+4. Artillery/War Machines - artillery_units, war_machines - (class: art_fix, art_fld, art_siege, ship_art, individual + caste: warmachine)
 5. Cavalry and Chariots
-6. Monsters
+6. Monsters - war_beasts - (caste: monster, war_beast)
