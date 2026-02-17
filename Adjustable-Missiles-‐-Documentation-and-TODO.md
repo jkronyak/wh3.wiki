@@ -8,3 +8,7 @@ TODO:
 - [ ] option to hide effect bundle (or default hide)
 - [ ] option to hide ability (or default hide)
 - [ ] ...
+
+
+Notes:
+- Missile damage stat shows debuff (ex. red) in campaign unit card; does not appear in battle. Should affect autoresolve since stat is being visibly updated.
