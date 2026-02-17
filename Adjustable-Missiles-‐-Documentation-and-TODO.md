@@ -7,7 +7,7 @@ TODO:
 - [ ] add range option
 - [ ] option to hide effect bundle (or default hide)
 - [ ] option to hide ability (or default hide)
-- [ ] ...
+- [ ] automate pack file reading and writing via rpfm_cli
 
 
 Notes:
