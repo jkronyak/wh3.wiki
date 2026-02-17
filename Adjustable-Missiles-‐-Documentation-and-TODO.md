@@ -6,4 +6,4 @@ TODO:
 - [ ] reload generation
 - [ ] option to hide effect bundle (or default hide)
 - [ ] option to hide ability (or default hide)
-- [ ] 
+- [ ] ...
