@@ -9,6 +9,9 @@ TODO:
 - [ ] option to hide ability (or default hide)
 - [ ] automate pack file reading and writing via rpfm_cli or rpfm_server
 
+rpfm_server wrapper functions to add
+- [ ] fetch required vanilla data (ex. db/ui_unit_groupings_tables)
+- [ ] 
 
 Notes:
 - Missile damage stat shows debuff (ex. red) in campaign unit card; does not appear in battle. Should affect autoresolve since stat is being visibly updated.
