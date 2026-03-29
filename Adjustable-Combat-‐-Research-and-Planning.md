@@ -1,44 +1,34 @@
--- armour_mod
--- armour_mod_mult
+Scripted effects will likely need to be applied from one of several sources.
 
--- melee_attack_mod
--- melee_attack_mod_mult
+1. campaign_bonus_value_ids_unit_sets_tables
+    * Used for all stats except for accuracy in Adjustable Missiles
+    * Effect is applied to a specific unit set
+    * Does not include everything; ex. spell_mastery_percentage_mod
+    * Junction: effect_bonus_value_ids_unit_sets_tables
 
--- melee_defence_mod
--- melee_defence_mod_mult
+2. campaign_bonus_value_ids_basic_tables
+    * Not used for anything in Adjustable Missiles currently.
+    * Effect is applied to all units
+    * May not include everything; does include spell_mastery_percentage_mod
+    * Junction: effect_bonus_value_basic_junction_tables
 
--- melee_damage_mod_add
--- melee_damage_mod_mult
+3. Abilities
+    * Several tables involved
+    * Currently used for accuracy in Adjustable Missiles
+    * May include things not possible with BV
 
--- melee_damage_ap_mod_add
--- melee_damage_ap_mod_mult
+4. effects_tables
+    * Not researched much yet
+    * Effect would be applied to all units. 
 
--- charge_bonus_for_land_units
--- unit_stat_bonus_charge_bonus_mod * says used in provice/sea-region
+Progress and Notes:
 
--- mod_land_movement_campaign * might be campaign movement
+* spell_mastery_percentage_mod
+    * Adds a flat +n% to the spell mastery attribute. Ex. Value: 25 => 100 + 25 = 125%
+    * May only work if the unit already has this attribute; do all wizards/casters have it by default? What about units that gain bound spells?
+    * Might be other effects to enable this. Also need to check ability implementation
 
--- morale
--- morale_land
--- morale_naval
--- morale_percentage_mod
+* unit_damage_resistance_physical_mod
+   * Adds a flat +n% to the physical resistance. Ex. 0 + 25% => 25%
+   * Unit does not need to have resistance beforehand
 
--- forced_spell_mastery_mod	Forced spell mastery mod (replaces raw value)
--- spell_mastery_percentage_mod	Percentage modifier for a character or military force's spell mastery.
-
--- damage_resistance_all_mod
--- damage_resistance_flame_mod
--- damage_resistance_magic_mod
--- damage_resistance_missile_mod
--- damage_resistance_physical_mod
-
--- unit_fatigue_resistance_mod
-
--- splash_attack_power_mod_add
--- unit_flaming_attack_mod
-
--- battle_barrier_health
--- battle_barrier_health_mod
-
--- battle_healing_cap_mod
--- heal_power_percent_mod
