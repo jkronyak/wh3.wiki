@@ -8,7 +8,7 @@ Scripted effects will likely need to be applied from one of several sources.
 
 2. campaign_bonus_value_ids_basic_tables
     * Not used for anything in Adjustable Missiles currently.
-    * Effect is applied to all units
+    * Effect is applied to all units MAYBE UPDATE GLOBAL SETTINGS TO USE THESE?
     * May not include everything; does include spell_mastery_percentage_mod
     * Junction: effect_bonus_value_basic_junction_tables
 
