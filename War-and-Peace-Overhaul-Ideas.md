@@ -1,13 +1,32 @@
 Add new mechanics that make war declarations and peace treaties more interesting and interactive.
 
-* Casus Belli: soft requirement of justification before declaring war; ex. Historical Rivalry, Territorial Claims
-  * Historical rivalry; ex. Greenskins and Dwarfs
-  * Territorial claims; non-empire faction captures Altdorf
-  * Many factions would not really need much justification, such as Chaos
-  * Generic casus belli? Imperialism, Bordering
-
-* Adjacency requirement
-
-* War exhaustion
+* Casus Belli:
+  * Soft requirement of justification before declaring a war
+  * Apply penalties if no justification is given; EU4 gave negative stability, and more aggressive expansion
+  * Obvious, built-in cases include historical rivalry or territorial claims; ex. Greenskins vs Dwarfs, or a non-Empire faction owning Altdorf
+  * However, most factions would not have specific casus belli, so we would need generic ones, or ways to create them.
+  * Maybe rely on diplomatic attitude
+    * Declaring war against a faction you are friendly with applies a penalty?
+  * Would likely need to tie in with additional system for aggressive expansion/coalitions
 
 * Coalitions
+  * When a faction expands too far too quickly, they gain aggressive expansion; this could start with diplomatic penalties.
+  * After reaching a threshold, neighboring factions will join together against the aggressor for a limited time.
+  * Reference and inspirition:
+    * Rome II DEI Submod - AI Uses Population and More
+    * Reactive World: Alliance: https://steamcommunity.com/sharedfiles/filedetails/?id=3663273850
+    * Reactive World: Confederations: https://steamcommunity.com/sharedfiles/filedetails/?id=3664775944
+
+* War score and exhaustion
+  * Factions accumulate exhaustion based on war
+  * Reference and inspiration:
+    * Bring the Boys Home: https://steamcommunity.com/sharedfiles/filedetails/?id=2850494354
+
+* Adjacency requirement
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=2871924437
+  * Maybe tie into Casus Belli
+
+* Occupying and annexing:
+  * Similar to EU4, territory is occupied during war, with the peace treaty determining the final result
+  * Probably very complicated to implement
+  * Ties in with war score and exhaustion
