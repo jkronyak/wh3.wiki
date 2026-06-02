@@ -12,7 +12,7 @@ Add new mechanics that make war declarations and peace treaties more interesting
 * Coalitions
   * When a faction expands too far too quickly, they gain aggressive expansion; this could start with diplomatic penalties.
   * After reaching a threshold, neighboring factions will join together against the aggressor for a limited time.
-  * Reference and inspirition:
+  * Reference and inspiration:
     * Rome II DEI Submod - AI Uses Population and More
     * Reactive World: Alliance: https://steamcommunity.com/sharedfiles/filedetails/?id=3663273850
     * Reactive World: Confederations: https://steamcommunity.com/sharedfiles/filedetails/?id=3664775944
