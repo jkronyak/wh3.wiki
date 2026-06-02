@@ -5,9 +5,12 @@ Add new mechanics that make war declarations and peace treaties more interesting
   * Apply penalties if no justification is given; EU4 gave negative stability, and more aggressive expansion
   * Obvious, built-in cases include historical rivalry or territorial claims; ex. Greenskins vs Dwarfs, or a non-Empire faction owning Altdorf
   * However, most factions would not have specific casus belli, so we would need generic ones, or ways to create them.
+    * Imperialism; fabricate claim; local rival; cultural differences
   * Maybe rely on diplomatic attitude
     * Declaring war against a faction you are friendly with applies a penalty?
   * Would likely need to tie in with additional system for aggressive expansion/coalitions
+  * Varying degrees of casus belli: imperialism, surprise attack, historical, etc.
+    * Differences in war score based on casus belli?
 
 * Coalitions
   * When a faction expands too far too quickly, they gain aggressive expansion; this could start with diplomatic penalties.
