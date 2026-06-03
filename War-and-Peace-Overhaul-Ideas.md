@@ -28,6 +28,14 @@ Add new mechanics that make war declarations and peace treaties more interesting
 * Adjacency requirement
   * https://steamcommunity.com/sharedfiles/filedetails/?id=2871924437
   * Maybe tie into Casus Belli
+  * Two approaches:
+    * Faction adjacency of n-degrees + shared sea regions
+      * Early implementation successful
+      * use cm:get_regions_adjacent_to_faction, BFS
+      * iterate through sea regions, use sea_region_manager:faction_sea_region_list(), find shared
+    * Euclidean distance
+      * Use cm:get_closest_settlement_from_faction_to_faction both ways; feed coordinates to cm:distance_squared
+
 
 * Occupying and annexing:
   * Similar to EU4, territory is occupied during war, with the peace treaty determining the final result
