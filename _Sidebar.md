@@ -7,6 +7,7 @@
 #### [[Race Defeat Traits]]
 #### [[War and Peace Overhaul Ideas]]
 ##### [[Adjacency and Distance]]
+##### [[Cassus Belli]]
 
 ***
 ### Research
