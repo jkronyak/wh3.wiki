@@ -1,4 +1,8 @@
-Add new mechanics that make war declarations and peace treaties more interesting and interactive.
+Add new mechanics that make war declarations, peace treaties, and conquest more interesting and interactive.
+* Goal is to add depth, decision making, less gamified/arcade-like systems.
+* Encourage factions to declare nearby wars
+* Encourage factions to make peace when it makes sense
+
 
 * Casus Belli:
   * Soft requirement of justification before declaring a war
