@@ -5,7 +5,7 @@
 ### Planning
 #### [[Difficulty Mod ‐ Concept A]]
 #### [[Race Defeat Traits]]
-#### [[War and Peace Overhaul Ideas]]
+#### [[Expansion]]
 ##### [[Adjacency and Distance]]
 ##### [[Casus Belli]]
 
