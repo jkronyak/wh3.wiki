@@ -9,3 +9,5 @@ Criteria brainstorming:
 * Race/Culture
 * Race-specific history, such as Greenskins vs Dwarfs
 * Ownership of core lands
+
+Rivals (ex. EU4)
